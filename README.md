@@ -19,4 +19,4 @@ Soy ingeniero de sistemas. Creo aplicaciones web, software de escritorio para Li
 
 ### `~$ ls ~/herramientas`
 
-<img src="assets/herramientas.svg" width="100%" alt="Python, Rust, JavaScript, Bash, HTML, Linux, React, Django, GTK, Vite, Docker">
+<img src="assets/herramientas.svg" width="100%" alt="Python, Rust, JavaScript, Bash, HTML, Linux, React, Django, GTK, Vite, Docker, Express, PHP, Laravel, SQL Server">
