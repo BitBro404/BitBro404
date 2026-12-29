@@ -1,10 +1,12 @@
-<a href="https://bitbro404.github.io"><img src="assets/banner.png" width="100%" alt="Luis José Pichón Gómez, desarrollador full stack y entusiasta de Linux"></a>
+<a href="https://bitbro404.github.io"><img src="assets/cabecera.svg" width="100%" alt="Luis José Pichón Gómez, desarrollador full stack y entusiasta de Linux"></a>
 
-Soy ingeniero de sistemas y vivo en Riohacha, La Guajira, Colombia. Creo aplicaciones web, software de escritorio para Linux y skills para agentes de IA.
+Soy ingeniero de sistemas. Creo aplicaciones web, software de escritorio para Linux y skills para agentes de IA.
 
-**[Portafolio](https://bitbro404.github.io)** · **[LinkedIn](https://www.linkedin.com/in/luis-pg)** · **[Correo](mailto:lpichon63@hotmail.com)**
+<a href="https://bitbro404.github.io"><img src="assets/boton-terminal.svg" height="40" alt="Portafolio"></a>
+<a href="https://www.linkedin.com/in/luis-pg"><img src="assets/boton-linkedin.svg" height="40" alt="LinkedIn"></a>
+<a href="mailto:lpichon63@hotmail.com"><img src="assets/boton-correo.svg" height="40" alt="Correo"></a>
 
-## Proyectos
+### `~$ ls ~/repos`
 
 | Proyecto | Qué es | Hecho con |
 |---|---|---|
@@ -15,18 +17,6 @@ Soy ingeniero de sistemas y vivo en Riohacha, La Guajira, Colombia. Creo aplicac
 | **[Stocket](https://github.com/BitBro404/Stocket)** | Asignación, mantenimiento y bajas de elementos TI. | React, Django |
 | **[BitControl](https://github.com/BitBro404/BitControl)** | Inventario y seguimiento del estado de los elementos TI. | React, Django |
 
-## Lenguajes y herramientas
+### `~$ ls ~/herramientas`
 
-<p>
-  <img src="assets/python.svg" width="48" height="48" alt="Python" title="Python">
-  <img src="assets/rust.svg" width="48" height="48" alt="Rust" title="Rust">
-  <img src="assets/javascript.svg" width="48" height="48" alt="JavaScript" title="JavaScript">
-  <img src="assets/gnubash.svg" width="48" height="48" alt="Bash" title="Bash">
-  <img src="assets/html5.svg" width="48" height="48" alt="HTML" title="HTML">
-  <img src="assets/react.svg" width="48" height="48" alt="React" title="React">
-  <img src="assets/django.svg" width="48" height="48" alt="Django" title="Django">
-  <img src="assets/gtk.svg" width="48" height="48" alt="GTK" title="GTK">
-  <img src="assets/vite.svg" width="48" height="48" alt="Vite" title="Vite">
-  <img src="assets/docker.svg" width="48" height="48" alt="Docker" title="Docker">
-  <img src="assets/linux.svg" width="48" height="48" alt="Linux" title="Linux">
-</p>
+<img src="assets/herramientas.svg" width="100%" alt="Python, Rust, JavaScript, Bash, HTML, Linux, React, Django, GTK, Vite, Docker">
