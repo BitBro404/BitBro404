@@ -11,6 +11,7 @@ Soy ingeniero de sistemas. Creo aplicaciones web, software de escritorio para Li
 | Proyecto | Qué es | Hecho con |
 |---|---|---|
 | **[Isla Dinámica](https://github.com/BitBro404/dinamic-island)** | Una píldora al estilo Dynamic Island para cualquier escritorio Linux, en Wayland y X11. | Python, Rust, GTK |
+| **[Isla Dinámica para Android](https://github.com/BitBro404/dinamic-island-android)** | Isla al estilo iPhone para teléfonos con HyperOS. Fork no oficial de [HyperBridge](https://github.com/D4vidDf/HyperBridge). | Kotlin |
 | **[planfirst](https://github.com/BitBro404/planfirst)** | Skill para Claude Code, Codex y OpenCode: plan aprobado antes de tocar el código. | Python, Bash |
 | **[Flujo Dev TDD](https://github.com/BitBro404/TDD-skill)** | Skill que coordina agentes de IA en varios repositorios, con pruebas primero. | Python |
 | **[Krystal](https://github.com/BitBro404/Krystal)** | Sistema de inventario para micro, pequeñas y medianas empresas. | React, Django |
